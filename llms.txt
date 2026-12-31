@@ -1,0 +1,38 @@
+# Sevo (سيفو)
+
+> Sevo is a free, open-source Android app that downloads video as MP4 and sound as MP3 from links and plays them in its own player. It includes an ad-blocking browser and an encrypted vault. No account, no tracking. Arabic and English.
+
+## Facts
+
+- Name: Sevo (in Arabic: سيفو)
+- Website: https://getsevo.online/
+- Platform: Android 7.0 or later, 64-bit (arm64). Not available for iPhone.
+- Price: free. No account or subscription.
+- Current version: 5.2, released 2026-12-31
+- File: 57.1 MB APK
+- Download: https://github.com/getsevo/sevo-site/releases/download/v5.2/sevo-5.2-arm64.apk
+- Licence: GPL-3.0
+- Source code and releases: https://github.com/getsevo/sevo-site
+- Distribution: this website and GitHub. Not on Google Play.
+- Formats: MP4 video; MP3 audio up to 320 kbps.
+- Does not break content protection (DRM). Users may only download what they have the right to.
+
+## Pages
+
+- [Arabic home page](https://getsevo.online/): features, installation guide, privacy and common questions.
+- [English home page](https://getsevo.online/en/): the same in English.
+- [User guide](https://getsevo.online/en/help.html): downloading, fixing a failed download or install, and how to reach us.
+- [Privacy policy](https://getsevo.online/en/privacy.html): what stays on the phone, what leaves it, and the permissions.
+- [Terms of use](https://getsevo.online/en/terms.html)
+
+## Common questions
+
+- How do I install it? Download the APK from the website, open it, allow your browser to install apps when asked, and if Play Protect warns, tap "More details" then "Install anyway".
+- How do updates work? The app checks for new versions by itself, downloads them, verifies their signature and installs them.
+- Where are files saved? In a Nazzel folder inside the phone's Movies, Music, Pictures and Download folders, or in a folder chosen in the settings.
+
+## Social
+
+- Telegram: https://t.me/getsevo
+- Facebook: https://www.facebook.com/getsevo.online
+- Instagram: https://www.instagram.com/getsevo.online/
