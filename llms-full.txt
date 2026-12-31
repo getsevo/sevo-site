@@ -69,6 +69,9 @@ Sevo comes from outside Google Play, so your phone asks before installing it. Th
 ### What is Sevo Downloader?
 Sevo (سيفو) is a free, open-source Android app that downloads video as MP4 and sound as MP3 from links and plays them in its own player, with an ad-blocking browser and an encrypted vault for private files.
 
+### Is Sevo a video downloader website?
+No, it is an Android app you install once, so no middleman website is needed: paste the link into it, or share the clip to it.
+
 ### Is the Sevo APK free to download?
 Yes. It asks for no account and no subscription.
 
@@ -204,7 +207,7 @@ No. Download public videos that you have the right to save.
 ### Is Sevo part of Facebook?
 No. Sevo is an independent app, not affiliated with Facebook or any other site.
 
-## How to download a TikTok video on Android
+## Download TikTok videos without watermark on Android
 https://getsevo.online/en/tiktok-video.html
 
 Copy the video’s link in TikTok, paste it into Sevo and choose video or sound.
@@ -227,7 +230,7 @@ No, it is an independent app. Don’t pass on other people’s videos without th
 
 ---
 
-# سيفو للتحميل: برنامج تنزيل وتحميل الفيديو للأندرويد
+# سيفو للتحميل: برنامج تحميل وتنزيل الفيديوهات للأندرويد
 
 > «سيفو للتحميل» (Sevo) برنامج مجاني لتنزيل وتحميل الفيديو على أندرويد من رابطه: بصيغة MP4، أو صوته وحده بصيغة MP3، ثم تشغيله بمشغّل مدمج، بلا حساب ولا تتبّع.
 
@@ -298,6 +301,9 @@ https://getsevo.online/
 ### ما هو برنامج «سيفو» للتحميل؟
 «سيفو للتحميل» (Sevo) تطبيق أندرويد مجاني ومفتوح المصدر، ينزّل الفيديو بصيغة MP4 والصوت بصيغة MP3 من روابطها، ويشغّلها بمشغّل مدمج، ومعه متصفح يمنع الإعلانات وخزنة مشفّرة للملفات الخاصة.
 
+### هل «سيفو» موقع لتحميل الفيديوهات؟
+لا، هو تطبيق لأندرويد تثبّته مرة واحدة، فلا تحتاج إلى موقع وسيط: الصق الرابط فيه، أو شارك المقطع إليه.
+
 ### هل تحميل برنامج «سيفو» مجاني؟
 نعم، ولا يطلب حسابًا ولا اشتراكًا.
 
@@ -349,7 +355,7 @@ https://getsevo.online/
 ### هل يحق لي تنزيل أي شيء؟
 لا. نزّل ما تملك حقه أو ما يسمح صاحبه بتنزيله، واحترم شروط كل موقع.
 
-## طريقة تحميل فيديو من رابط على الأندرويد
+## تحميل الفيديوهات من رابط على الأندرويد
 https://getsevo.online/download-video.html
 
 انسخ رابط الفيديو، والصقه في «سيفو»، واختر الجودة. يُحفظ الملف على هاتفك ويظهر في مكتبتك.
@@ -413,10 +419,10 @@ https://getsevo.online/whatsapp-status.html
 ### هل لي أن أنشر حالة غيري؟
 لا تنشر ما ليس لك إلا بإذن صاحبه.
 
-## تحميل فيديو من فيسبوك على الأندرويد
+## تحميل فيديو من الفيس بوك على الأندرويد
 https://getsevo.online/facebook-video.html
 
-انسخ رابط مقطع فيسبوك والصقه في «سيفو»، ثم اختر الجودة.
+لتنزيل فيديوهات فيسبوك: انسخ رابط المقطع والصقه في «سيفو»، ثم اختر الجودة.
 
 ### خطوات التحميل
 1. ثبّت «سيفو»: نزّل ملف التطبيق من هذا الموقع وثبّته، وتجد الشرح في طريقة التثبيت.
@@ -433,10 +439,10 @@ https://getsevo.online/facebook-video.html
 ### هل «سيفو» تابع لفيسبوك؟
 لا، «سيفو» تطبيق مستقل لا يتبع فيسبوك ولا أي موقع آخر.
 
-## تحميل فيديو من تيك توك على الأندرويد
+## تحميل فيديو تيك توك بدون علامة مائية على الأندرويد
 https://getsevo.online/tiktok-video.html
 
-انسخ رابط المقطع من تيك توك والصقه في «سيفو»، ثم اختر فيديو أو صوتًا.
+لتنزيل فيديوهات تيك توك: انسخ رابط المقطع والصقه في «سيفو»، ثم اختر فيديو أو صوتًا.
 
 ### خطوات التحميل
 1. ثبّت «سيفو»: نزّل ملف التطبيق من هذا الموقع وثبّته، وتجد الشرح في طريقة التثبيت.

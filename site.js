@@ -44,7 +44,8 @@
       if (!waiting) { waiting = true; requestAnimationFrame(moved); }
     }, { passive: true });
     up.addEventListener('click', () => scrollTo({ top: 0, behavior: calm.matches ? 'auto' : 'smooth' }));
-    moved();
+    // In the next frame, when the page is laid out anyway: reading its height now would force a layout.
+    requestAnimationFrame(moved);
   }
 
   const note = document.querySelector('.toast');
