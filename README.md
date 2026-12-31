@@ -28,9 +28,9 @@ Free Android app that downloads MP4 video and MP3 audio and plays them. No accou
 </div>
 
 <p align="center">
-  <img src="img/screen-player.jpg" alt="مشغّل الموسيقى" width="30%">
-  <img src="img/screen-mixer.jpg" alt="ميكسر الصوت" width="30%">
-  <img src="img/screen-settings.jpg" alt="الإعدادات" width="30%">
+  <img src="img/screen-player.webp" alt="مشغّل الموسيقى" width="30%">
+  <img src="img/screen-mixer.webp" alt="ميكسر الصوت" width="30%">
+  <img src="img/screen-settings.webp" alt="الإعدادات" width="30%">
 </p>
 
 <div dir="rtl">

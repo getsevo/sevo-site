@@ -6,11 +6,11 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://getsevo.online/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsevo.online/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://getsevo.online/"/>
-    <image:image><image:loc>https://getsevo.online/img/sheet.jpg</image:loc></image:image>
-    <image:image><image:loc>https://getsevo.online/img/shot-share.jpg</image:loc></image:image>
-    <image:image><image:loc>https://getsevo.online/img/screen-player.jpg</image:loc></image:image>
-    <image:image><image:loc>https://getsevo.online/img/screen-mixer.jpg</image:loc></image:image>
-    <image:image><image:loc>https://getsevo.online/img/screen-settings.jpg</image:loc></image:image>
+    <image:image><image:loc>https://getsevo.online/img/sheet.webp</image:loc></image:image>
+    <image:image><image:loc>https://getsevo.online/img/shot-share.webp</image:loc></image:image>
+    <image:image><image:loc>https://getsevo.online/img/screen-player.webp</image:loc></image:image>
+    <image:image><image:loc>https://getsevo.online/img/screen-mixer.webp</image:loc></image:image>
+    <image:image><image:loc>https://getsevo.online/img/screen-settings.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://getsevo.online/en/</loc>
@@ -18,11 +18,11 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://getsevo.online/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getsevo.online/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://getsevo.online/"/>
-    <image:image><image:loc>https://getsevo.online/img/sheet-en.jpg</image:loc></image:image>
-    <image:image><image:loc>https://getsevo.online/img/shot-share-en.jpg</image:loc></image:image>
-    <image:image><image:loc>https://getsevo.online/img/screen-player-en.jpg</image:loc></image:image>
-    <image:image><image:loc>https://getsevo.online/img/screen-mixer-en.jpg</image:loc></image:image>
-    <image:image><image:loc>https://getsevo.online/img/screen-settings-en.jpg</image:loc></image:image>
+    <image:image><image:loc>https://getsevo.online/img/sheet-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://getsevo.online/img/shot-share-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://getsevo.online/img/screen-player-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://getsevo.online/img/screen-mixer-en.webp</image:loc></image:image>
+    <image:image><image:loc>https://getsevo.online/img/screen-settings-en.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://getsevo.online/help.html</loc>
