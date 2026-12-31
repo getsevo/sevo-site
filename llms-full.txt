@@ -1,0 +1,455 @@
+# Sevo Downloader: free video & MP3 downloader APK for Android
+
+> Sevo Downloader is a free video and music downloader for Android: it saves a video from its link as MP4, or just its sound as MP3, and plays it in its own player. No account, no tracking.
+
+https://getsevo.online/en/
+
+## Sevo at a glance
+- Name: Sevo (سيفو)
+- Type: Media downloader and player for Android
+- Downloads from: Facebook, TikTok, Instagram and other sites, and direct file links
+- Price: Free
+- Version: 5.2
+- Released: December 31, 2026
+- File size: 57.1 MB
+- Requires: Android 7.0 or later, 64-bit processor
+- Formats: MP4 video, MP3 sound up to 320 kbps
+- Languages: Arabic and English
+- Account: Not needed
+- Licence: GPL-3.0, open source
+- Where to get it: This website, not Google Play
+- Official website: getsevo.online
+
+## Everything you need in one app
+
+### Download from any app
+Share a link with Sevo and a small sheet opens over what you are watching: choose video or sound, then the quality, and the download starts.
+- Quick downloads: Pick the quality without waiting for details; one file is split across several connections and retried if the network drops.
+- Part of a clip: Choose a start and an end time; where the site allows it, only that part is downloaded.
+- Built-in browser: Blocks ads, and shows a download arrow when a clip plays.
+- Widgets and control: The copied link and your music on the home screen, a speed limit and a data counter.
+
+### A player for your whole library
+Music and video in one place, with a sound mixer and ready modes.
+- Library and two players: Folders, playlists, a sound mixer, a sleep timer and subtitles for video.
+- Lyrics and alarm: Synced lyrics and song details when you ask, and an alarm that plays a song of yours.
+- WhatsApp statuses: View the statuses you received and keep the ones you like.
+- Book reader: Open PDF and EPUB inside the app, with a night mode, from where you stopped.
+
+### Find what is worth keeping
+Search inside the app, and follow what is popular where you are, every day.
+- Search inside the app: Look for a video or a song and download a result with one tap.
+- Your country’s trends: What is popular where you are, or in any country you choose, renewed every day.
+- Films and books: Search any film or book. Downloads are for what is legally free; newer films show their trailer and where to watch.
+- Saved and following: Set a clip or a book aside, and follow a channel to hear about what is new.
+
+### Your files stay yours
+An app lock, an encrypted vault, and tools that keep what you saved in order.
+- File tools: Clear out duplicates and large files, send and receive from a computer with a QR code, and make GIFs.
+- Recycle bin: What you delete stays for 30 days, and comes back when you change your mind.
+- Lock and vault: A PIN or fingerprint, and an encrypted (AES-256) vault for private files.
+- Arabic and English: The whole app in either language, in light or dark.
+
+## How to download a video in three steps
+1. Bring the link: Copy it and paste it into Sevo, press Share in any app and choose Sevo, or select a written link and pick Sevo from the text menu.
+2. Pick the quality: MP4 video in the qualities the site offers, each with its size, or MP3 sound up to 320 kbps.
+3. Play it from your library: The download carries on in the background, you can pause and resume it, then play it inside the app.
+
+## Download the Sevo APK for Android and install it
+Sevo comes from outside Google Play, so your phone asks before installing it. These questions appear with any APK file; here is how to answer them.
+1. Download the file from this site: Tap “Download the app” in your phone’s browser. If the browser warns that the file might be harmful, which it does for APK files, choose “Download anyway”.
+2. Open the file: From the download notification, or from Downloads in your file manager.
+3. Allow your browser to install: If the phone says your browser isn’t allowed to install unknown apps, tap Settings, turn on “Allow from this source”, and go back to the file. On Android 7 the option is “Unknown sources” in the security settings.
+4. Samsung phones: pause Auto Blocker: If the phone blocks the install, open Settings, then Security and privacy, then Auto Blocker, turn it off, install the app and turn it back on. You may need to do this again when updating.
+5. If Play Protect warns you: It may offer to scan the app, or say it hasn’t seen it before. Accept the scan if offered; if a warning appears, tap “More details” and then “Install anyway”. There is no need to turn Play Protect off.
+6. Open Sevo: Allow notifications and file access when asked. You can then take back your browser’s permission to install.
+
+## Common questions
+
+### What is Sevo Downloader?
+Sevo (سيفو) is a free, open-source Android app that downloads video as MP4 and sound as MP3 from links and plays them in its own player, with an ad-blocking browser and an encrypted vault for private files.
+
+### Is the Sevo APK free to download?
+Yes. It asks for no account and no subscription.
+
+### How do I download a video from a link to my phone?
+Copy the link and paste it into Sevo, or tap Share in the app where you see the video and choose Sevo, then pick the quality. The file is saved on your phone and appears in your library. Step by step (https://getsevo.online/en/download-video.html).
+
+### How do I download a Facebook video?
+Copy the video’s link, paste it into Sevo and pick the quality. Step by step (https://getsevo.online/en/facebook-video.html).
+
+### How do I download a TikTok video without a watermark?
+Paste the link into Sevo: it takes the copy without the watermark when the site offers one. Step by step (https://getsevo.online/en/tiktok-video.html).
+
+### How do I convert a video to MP3?
+After pasting the link, choose “Sound MP3”, then the quality, up to 320 kbps. A video already on your phone can be converted from Files. Both ways in detail (https://getsevo.online/en/video-to-mp3.html).
+
+### How do I save WhatsApp statuses?
+View the status in WhatsApp, then open Statuses in Sevo and save what you like. The steps (https://getsevo.online/en/whatsapp-status.html).
+
+### How do I download MP3 songs to my phone?
+Copy the clip’s link or share it to Sevo, choose “Sound MP3” and then the quality, up to 320 kbps. The file is saved and the music player plays it. In detail (https://getsevo.online/en/video-to-mp3.html).
+
+### Does Sevo play files without internet?
+Yes. What you have downloaded is on your phone and plays offline; downloading itself needs a connection.
+
+### How do I install the APK file?
+Download the file from this site and open it, then allow your browser to install apps when the phone asks. If Play Protect warns you, tap “More details” and then “Install anyway”.
+
+### Is Sevo safe?
+Its source code is published under GPL-3.0 for anyone to read, and the file is signed with the developer’s key, so your phone refuses an update signed by anyone else. It contains no trackers. Get it only from this website.
+
+### Why is it not on Google Play?
+The store’s policies do not accept some of what a downloader of this kind does, so it is offered directly from this website.
+
+### Is it a video downloader for all sites?
+It supports many sites, Facebook, TikTok and Instagram among them, and direct file links. Some sites require signing in or refuse requests for a while, and Sevo does not break content protection (DRM).
+
+### Where are files saved?
+In a Nazzel folder inside your phone’s Movies, Music, Pictures and Download folders, or in a folder you choose in the settings.
+
+### What does Sevo need to run?
+An Android phone, version 7.0 or later, with a 64-bit processor, and room for the install file (57.1 MB) and for what you download.
+
+### Does it work on iPhone?
+No. Sevo is for Android only, version 7 and later.
+
+### How do I get updates?
+The app looks for new versions by itself. When one is out it asks you to install it: it downloads it, checks its signature and installs it, and the first time it may ask you to allow Sevo to install apps.
+
+### May I download anything?
+No. Download what you have the right to, or what its owner allows, and respect each site’s terms.
+
+## How to download a video from a link on Android
+https://getsevo.online/en/download-video.html
+
+Copy the video’s link, paste it into Sevo and pick the quality. The file is saved on your phone and appears in your library.
+
+### Steps
+1. Install Sevo: Download the app from this website and install it. The phone’s warnings are explained in how to install.
+2. Copy the video’s link: From the app or page where you watch it. Or tap Share there and choose Sevo.
+3. Paste it on Home: Press the paste button beside the link box and the quality sheet opens. If you typed the link, press the arrow.
+4. Pick the quality: MP4 video in the quality you want, each with its size, or MP3 sound. It keeps downloading in the background; pause or resume it when you like.
+
+### The video doesn’t show after pasting the link. What now?
+Open its page in the Browser inside Sevo, play the clip, then press the download arrow when it shows.
+
+### Does it work with every site?
+Many sites and direct file links are supported. Private or DRM-protected clips are not downloaded.
+
+### What may I download?
+What you own, or what its owner allows, keeping to each site’s terms.
+
+## How to convert video to MP3 on Android
+https://getsevo.online/en/video-to-mp3.html
+
+There are two ways to get an MP3: from the video’s link, or from a video already on your phone.
+
+### From the video’s link
+1. Copy the link: Or tap Share in the app where you watch the video and choose Sevo.
+2. Choose “Sound MP3”: In the quality sheet, pick sound instead of video.
+3. Pick the quality: Up to 320 kbps, and the download starts.
+
+### From a video on your phone
+1. Open Files: Find the video whose sound you want.
+2. Open its options: Press the three dots beside it, then “Tools: trim, convert, shrink, GIF”.
+3. Press “Convert to MP3 audio”: The sound file appears in your library.
+
+### Does converting improve the sound?
+No. An MP3 can’t be better than the video’s original sound.
+
+### Can I keep just part of it?
+Yes. In Tools choose “Trim” and set the start and the end.
+
+### Can I change the song’s name and cover?
+Yes: in the MP3 file’s options choose “Edit name, artist and cover”.
+
+## How to save WhatsApp statuses on Android
+https://getsevo.online/en/whatsapp-status.html
+
+View the status in WhatsApp, then open Statuses in Sevo and save what you like.
+
+### Steps
+1. View the status in WhatsApp: A status reaches your phone only once you have seen it.
+2. Open Statuses: From Sevo’s home screen.
+3. Allow reading statuses: Press WhatsApp or WhatsApp Business, then “Use this folder” and allow. You do this once.
+4. Save: Press save on what you want, or “Save all”.
+
+### The status I want isn’t there?
+View it in WhatsApp, then come back. Statuses go from WhatsApp after about a day.
+
+### Does Sevo read my messages?
+It doesn’t read your chats. To show statuses it opens the statuses folder you allow.
+
+### May I post someone else’s status?
+Don’t pass on what isn’t yours without its owner’s permission.
+
+## How to download a Facebook video on Android
+https://getsevo.online/en/facebook-video.html
+
+Copy the link of the Facebook video, paste it into Sevo and pick the quality.
+
+### Steps
+1. Install Sevo: Download the app from this website and install it; see how to install.
+2. Copy the video’s link: In Facebook press Share under the video, then Copy link.
+3. Paste it into Sevo: Press the paste button beside the link box on the home screen.
+4. Pick the quality: MP4 video or MP3 sound. The download starts and the file appears in your library.
+
+### The video doesn’t show after pasting the link?
+Open it in the Browser inside Sevo, play it, then press the download arrow when it shows.
+
+### Are private videos downloaded?
+No. Download public videos that you have the right to save.
+
+### Is Sevo part of Facebook?
+No. Sevo is an independent app, not affiliated with Facebook or any other site.
+
+## How to download a TikTok video on Android
+https://getsevo.online/en/tiktok-video.html
+
+Copy the video’s link in TikTok, paste it into Sevo and choose video or sound.
+
+### Steps
+1. Install Sevo: Download the app from this website and install it; see how to install.
+2. Copy the video’s link: In TikTok press the share arrow on the video, then Copy link.
+3. Paste it into Sevo: Press the paste button beside the link box on the home screen.
+4. Choose video or “Sound MP3”: The download starts, and the file is in your library.
+
+### Is the TikTok video saved without a watermark?
+Sevo takes the copy without the watermark when the site offers one. It does not erase a mark from a copy that only comes with it.
+
+### Can I keep just the sound?
+Yes, choose “Sound MP3”.
+
+### Is Sevo part of TikTok?
+No, it is an independent app. Don’t pass on other people’s videos without their permission.
+
+
+---
+
+# سيفو للتحميل: برنامج تنزيل وتحميل الفيديو للأندرويد
+
+> «سيفو للتحميل» (Sevo) برنامج مجاني لتنزيل وتحميل الفيديو على أندرويد من رابطه: بصيغة MP4، أو صوته وحده بصيغة MP3، ثم تشغيله بمشغّل مدمج، بلا حساب ولا تتبّع.
+
+https://getsevo.online/
+
+## معلومات سريعة عن «سيفو»
+- الاسم: سيفو (Sevo)
+- النوع: تنزيل الوسائط وتشغيلها، لأندرويد
+- يحمّل من: فيسبوك وتيك توك وإنستغرام ومواقع أخرى، وروابط الملفات المباشرة
+- السعر: مجاني
+- الإصدار: 5.2
+- تاريخ الإصدار: 31 ديسمبر 2026
+- حجم الملف: 57.1 ميغابايت
+- يتطلب: أندرويد 7.0 أو أحدث، بمعالج 64 بت
+- الصيغ: فيديو MP4، وصوت MP3 حتى 320 كيلوبت
+- اللغات: العربية والإنجليزية
+- الحساب: غير مطلوب
+- الرخصة: GPL-3.0، مفتوح المصدر
+- التوزيع: من هذا الموقع مباشرة، وليس على جوجل بلاي
+- الموقع الرسمي: getsevo.online
+
+## كل ما تحتاج إليه في تطبيق واحد
+
+### تنزيل من أي تطبيق
+شارك رابطًا مع «سيفو» فيظهر مربع صغير فوق ما تشاهده: اختر فيديو أو صوتًا ثم الجودة، ويبدأ التنزيل.
+- تنزيل سريع: تختار الجودة دون انتظار التفاصيل، ويقسّم الملف على عدة وصلات، ويعيد المحاولة وحده إن انقطعت الشبكة.
+- جزء من مقطع: حدّد من وقت إلى وقت، وحيث يسمح الموقع لا يُنزَّل إلا ذلك الجزء.
+- متصفح داخلي: يمنع الإعلانات، ويظهر سهم التنزيل حين يعمل مقطع.
+- ويدجت وتحكم: الرابط المنسوخ والموسيقى من الشاشة الرئيسية، وحدّ للسرعة، وعدّاد للبيانات.
+
+### مشغّل يليق بمكتبتك
+موسيقى وفيديو في مكان واحد، مع ميكسر صوت بأوضاع جاهزة.
+- مكتبة ومشغّلان: مجلدات وقوائم تشغيل وميكسر صوت ومؤقت نوم وترجمة للفيديو.
+- كلمات ومنبّه: كلمات متزامنة وبيانات للأغنية بطلبك، ومنبّه بأغنية من مكتبتك.
+- حالات واتساب: شاهد الحالات التي وصلتك، واحفظ ما يعجبك منها.
+- قارئ كتب: افتح PDF وEPUB داخل التطبيق، بوضع ليلي ومن حيث توقفت.
+
+### اكتشف ما يستحق التنزيل
+ابحث من داخل التطبيق، وتابع ما يروج في بلدك كل يوم.
+- بحث داخل التطبيق: ابحث عن فيديو أو أغنية، ونزّل النتيجة بضغطة.
+- ترندات بلدك: الرائج في بلدك أو أي بلد تختاره، يتجدد كل يوم.
+- أفلام وكتب: ابحث عن أي فيلم أو كتاب. التنزيل للمتاح قانونًا، وللأفلام الحديثة إعلانها وأماكن عرضها.
+- محفوظات ومتابعة: ضع مقطعًا أو كتابًا جانبًا، وتابع قناة فيصلك إشعار بجديدها.
+
+### ملفاتك لك وحدك
+قفل للتطبيق وخزنة مشفّرة، وأدوات ترتّب ما حفظته.
+- أدوات للملفات: نظّف المكرر والكبير، وأرسل ملفاتك واستقبلها من حاسوب برمز QR، واصنع صور GIF.
+- سلة المحذوفات: ما تحذفه يبقى 30 يومًا، وتسترجعه متى غيّرت رأيك.
+- قفل وخزنة: رقم سري أو بصمة، وخزنة مشفّرة (AES-256) لملفاتك الخاصة.
+- عربي وإنجليزي: واجهة بالعربية الفصحى أو الإنجليزية، بوضع فاتح أو داكن.
+
+## كيف تنزّل فيديو في ثلاث خطوات
+1. هات الرابط: انسخه والصقه في «سيفو»، أو اضغط «مشاركة» في أي تطبيق واختر «سيفو»، أو حدّد رابطًا مكتوبًا واختر «سيفو» من قائمة النص.
+2. اختر الجودة: فيديو MP4 بالجودات التي يتيحها الموقع مع حجم كل منها، أو صوت MP3 حتى 320 كيلوبت.
+3. شغّله من مكتبتك: يكمل التنزيل في الخلفية، وتستطيع إيقافه واستئنافه، ثم تشغّله من داخل التطبيق.
+
+## تحميل برنامج «سيفو» للأندرويد وتثبيته
+يأتي «سيفو» من خارج متجر جوجل بلاي، لذلك يسألك الهاتف قبل تثبيته. هذه الأسئلة تظهر مع أي ملف APK، وهكذا تجيب عنها.
+1. نزّل الملف من هذا الموقع: اضغط «تنزيل التطبيق» في متصفح هاتفك. إن نبّهك المتصفح إلى أن الملف قد يكون ضارًا، وهو تنبيه يظهر مع ملفات APK، فاختر «تنزيل على أي حال» (Download anyway).
+2. افتح الملف: من إشعار اكتمال التنزيل، أو من «التنزيلات» في مدير الملفات.
+3. اسمح للمتصفح بالتثبيت: إن قال الهاتف إن المتصفح غير مسموح له بتثبيت التطبيقات، فاضغط «الإعدادات»، وفعّل «السماح من هذا المصدر»، ثم ارجع إلى الملف. في أندرويد 7 اسم الخيار «مصادر غير معروفة» في إعدادات الأمان.
+4. في هواتف سامسونج: أوقف Auto Blocker مؤقتًا: إن منعك الهاتف من التثبيت، فافتح الإعدادات، ثم «الأمان والخصوصية»، ثم Auto Blocker، وأوقفه، وثبّت التطبيق، ثم أعد تشغيله. وقد تحتاج إلى ذلك مرة أخرى عند التحديث.
+5. إن ظهر تنبيه Play Protect: قد يعرض فحص التطبيق، أو ينبّهك إلى أنه لا يعرفه. اقبل الفحص إن عُرض عليك، وإن ظهر التحذير فاضغط «المزيد من التفاصيل» ثم «التثبيت على أي حال» (Install anyway). لا حاجة إلى إيقاف Play Protect.
+6. افتح «سيفو»: اسمح بالإشعارات وبالوصول إلى الملفات حين يطلبهما. ويمكنك بعدها إلغاء سماح المتصفح بالتثبيت.
+
+## أسئلة متكررة
+
+### ما هو برنامج «سيفو» للتحميل؟
+«سيفو للتحميل» (Sevo) تطبيق أندرويد مجاني ومفتوح المصدر، ينزّل الفيديو بصيغة MP4 والصوت بصيغة MP3 من روابطها، ويشغّلها بمشغّل مدمج، ومعه متصفح يمنع الإعلانات وخزنة مشفّرة للملفات الخاصة.
+
+### هل تحميل برنامج «سيفو» مجاني؟
+نعم، ولا يطلب حسابًا ولا اشتراكًا.
+
+### كيف أحمّل فيديو من رابط إلى هاتفي؟
+انسخ الرابط والصقه في «سيفو»، أو اضغط «مشاركة» في التطبيق الذي ترى فيه الفيديو واختر «سيفو»، ثم اختر الجودة. يُحفظ الملف على هاتفك ويظهر في مكتبتك. الشرح خطوة بخطوة (https://getsevo.online/download-video.html).
+
+### كيف أحمّل فيديو من فيسبوك؟
+انسخ رابط المقطع والصقه في «سيفو»، ثم اختر الجودة. الخطوات بالتفصيل (https://getsevo.online/facebook-video.html).
+
+### كيف أحمّل فيديو من تيك توك بدون علامة مائية؟
+انسخ الرابط والصقه في «سيفو»، فيأخذ النسخة الخالية من العلامة حين يوفّرها الموقع. الخطوات بالتفصيل (https://getsevo.online/tiktok-video.html).
+
+### كيف أحوّل الفيديو إلى MP3؟
+بعد لصق الرابط اختر «صوت MP3»، ثم الجودة حتى 320 كيلوبت. ويمكنك تحويل فيديو محفوظ على هاتفك من «ملفاتي». الطريقتان بالتفصيل (https://getsevo.online/video-to-mp3.html).
+
+### كيف أحفظ حالات واتساب؟
+شاهد الحالة في واتساب، ثم افتح «الحالات» في «سيفو» واحفظ ما تريد. الخطوات بالتفصيل (https://getsevo.online/whatsapp-status.html).
+
+### كيف أحمّل أغاني MP3 على هاتفي؟
+انسخ رابط المقطع أو شاركه إلى «سيفو»، واختر «صوت MP3» ثم الجودة حتى 320 كيلوبت، فيُحفظ الملف ويشغّله مشغّل الموسيقى. الطريقة بالتفصيل (https://getsevo.online/video-to-mp3.html).
+
+### هل يشغّل «سيفو» الملفات دون إنترنت؟
+نعم، ما نزّلته محفوظ على هاتفك ويعمل دون اتصال، أما التنزيل نفسه فيحتاج إلى الإنترنت.
+
+### كيف أثبّت ملف APK على هاتفي؟
+نزّل الملف من هذا الموقع وافتحه، ثم اسمح للمتصفح بتثبيت التطبيقات حين يطلب الهاتف ذلك. وإن ظهر تنبيه Play Protect فاضغط «المزيد من التفاصيل» ثم «التثبيت على أي حال».
+
+### هل «سيفو» آمن؟
+شيفرته المصدرية منشورة برخصة GPL-3.0 ليفحصها من يشاء، وملفه موقّع بمفتاح المطوّر فلا يقبل الهاتف تحديثًا من غيره، ولا يضم أدوات تتبّع. نزّله من هذا الموقع وحده.
+
+### لماذا ليس على متجر جوجل بلاي؟
+سياسات المتجر لا تقبل بعض ما يفعله تطبيق تنزيل من هذا النوع، لذلك يُوزَّع من هذا الموقع مباشرة.
+
+### هل هو برنامج تحميل من جميع المواقع؟
+يحمّل من مواقع كثيرة، منها فيسبوك وتيك توك وإنستغرام، ومن روابط الملفات المباشرة. بعض المواقع تشترط تسجيل الدخول أو ترفض الطلبات مؤقتًا، ولا يفك «سيفو» حماية المحتوى (DRM).
+
+### أين تُحفظ الملفات؟
+في مجلد Nazzel داخل مجلدات الأفلام والموسيقى والصور والتنزيلات في هاتفك، أو في مجلد تختاره من الإعدادات.
+
+### ما متطلبات تشغيل «سيفو»؟
+هاتف أندرويد 7.0 أو أحدث بمعالج 64 بت، ومساحة تتسع لملف التثبيت (57.1 ميغابايت) ولما تنزّله.
+
+### هل يعمل على آيفون؟
+لا، «سيفو» لأندرويد فقط، من الإصدار 7 وما بعده.
+
+### كيف أحصل على التحديثات؟
+يتحقق التطبيق من الإصدارات الجديدة بنفسه، وعند صدور إصدار جديد يطلب منك تثبيته: ينزّله ويتحقق من توقيعه ثم يثبّته، وقد يطلب منك أول مرة السماح لـ«سيفو» بتثبيت التطبيقات.
+
+### هل يحق لي تنزيل أي شيء؟
+لا. نزّل ما تملك حقه أو ما يسمح صاحبه بتنزيله، واحترم شروط كل موقع.
+
+## طريقة تحميل فيديو من رابط على الأندرويد
+https://getsevo.online/download-video.html
+
+انسخ رابط الفيديو، والصقه في «سيفو»، واختر الجودة. يُحفظ الملف على هاتفك ويظهر في مكتبتك.
+
+### خطوات التحميل
+1. ثبّت «سيفو»: نزّل ملف التطبيق من هذا الموقع وثبّته، وتجد تنبيهات الهاتف وحلّها في طريقة التثبيت.
+2. انسخ رابط الفيديو: من التطبيق أو الصفحة التي تشاهده فيها. أو اضغط «مشاركة» هناك واختر «سيفو» مباشرة.
+3. الصقه في «الرئيسية»: اضغط زر اللصق بجانب خانة الرابط، فيظهر مربع الجودة. وإن كتبت الرابط بنفسك فاضغط السهم.
+4. اختر الجودة: فيديو MP4 بالجودة التي تريدها مع حجم كل منها، أو صوت MP3. يكمل التنزيل في الخلفية، وتوقفه أو تتابعه متى شئت.
+
+### لا يظهر الفيديو بعد لصق الرابط، فماذا أفعل؟
+افتح صفحته في «المتصفح» داخل «سيفو»، وشغّل المقطع، ثم اضغط سهم التنزيل حين يظهر.
+
+### هل يحمّل من كل المواقع؟
+يدعم مواقع كثيرة وروابط الملفات المباشرة. أما المقاطع الخاصة أو المحمية (DRM) فلا تُحمَّل.
+
+### ما الذي يحق لي تحميله؟
+ما تملكه، أو ما يأذن صاحبه بتنزيله، مع احترام شروط كل موقع.
+
+## تحويل الفيديو إلى MP3 على الأندرويد
+https://getsevo.online/video-to-mp3.html
+
+تحصل على ملف MP3 بطريقتين: من رابط الفيديو، أو من فيديو محفوظ على هاتفك.
+
+### من رابط الفيديو
+1. انسخ الرابط: أو اضغط «مشاركة» في التطبيق الذي تشاهد فيه الفيديو واختر «سيفو».
+2. اختر «صوت MP3»: في مربع الجودة اختر الصوت بدل الفيديو.
+3. اختر الجودة: حتى 320 كيلوبت، ثم يبدأ التنزيل.
+
+### من فيديو على هاتفك
+1. افتح «ملفاتي»: وابحث عن الفيديو الذي تريد صوته.
+2. افتح خيارات الملف: اضغط النقاط الثلاث بجانبه، ثم «أدوات: قص وتحويل وتصغير وGIF».
+3. اضغط «تحويل إلى صوت MP3»: ويظهر الملف الصوتي في مكتبتك.
+
+### هل يزيد التحويل جودة الصوت؟
+لا. لا يمكن لملف MP3 أن يكون أجود من صوت الفيديو الأصلي.
+
+### هل أستطيع قص جزء من المقطع فقط؟
+نعم. في «الأدوات» اختر «قص مقطع» وحدّد البداية والنهاية.
+
+### هل أعدّل اسم الأغنية وغلافها؟
+نعم، من خيارات ملف MP3 اختر «تعديل الاسم والفنان والغلاف».
+
+## حفظ حالات واتساب على الأندرويد
+https://getsevo.online/whatsapp-status.html
+
+شاهد الحالة في واتساب، ثم افتح «الحالات» في «سيفو» واحفظ ما يعجبك.
+
+### خطوات الحفظ
+1. شاهد الحالة في واتساب: لا تصل الحالة إلى هاتفك إلا بعد مشاهدتها.
+2. افتح «الحالات»: من الشاشة الرئيسية في «سيفو».
+3. اسمح بقراءة الحالات: اضغط «واتساب» أو «واتساب للأعمال»، ثم «استخدام هذا المجلد» ووافق. تفعل ذلك مرة واحدة.
+4. احفظ: اضغط «احفظ» على ما تريده، أو «احفظ الكل».
+
+### لا تظهر الحالة التي أريدها؟
+شاهدها في واتساب ثم ارجع. وتختفي الحالات من واتساب بعد يوم تقريبًا.
+
+### هل يقرأ «سيفو» رسائلي؟
+لا يقرأ محادثاتك. ولعرض الحالات يفتح مجلدها الذي تسمح له به.
+
+### هل لي أن أنشر حالة غيري؟
+لا تنشر ما ليس لك إلا بإذن صاحبه.
+
+## تحميل فيديو من فيسبوك على الأندرويد
+https://getsevo.online/facebook-video.html
+
+انسخ رابط مقطع فيسبوك والصقه في «سيفو»، ثم اختر الجودة.
+
+### خطوات التحميل
+1. ثبّت «سيفو»: نزّل ملف التطبيق من هذا الموقع وثبّته، وتجد الشرح في طريقة التثبيت.
+2. انسخ رابط المقطع: في فيسبوك اضغط «مشاركة» تحت المقطع، ثم «نسخ الرابط».
+3. الصقه في «سيفو»: اضغط زر اللصق بجانب خانة الرابط في الشاشة الرئيسية.
+4. اختر الجودة: فيديو MP4 أو صوت MP3، ويبدأ التنزيل ويظهر الملف في مكتبتك.
+
+### لم يظهر الفيديو بعد لصق الرابط؟
+افتح المقطع في «المتصفح» داخل «سيفو»، وشغّله، ثم اضغط سهم التنزيل حين يظهر.
+
+### هل تُحمَّل المقاطع الخاصة؟
+لا. حمّل المقاطع العامة التي يحق لك تنزيلها.
+
+### هل «سيفو» تابع لفيسبوك؟
+لا، «سيفو» تطبيق مستقل لا يتبع فيسبوك ولا أي موقع آخر.
+
+## تحميل فيديو من تيك توك على الأندرويد
+https://getsevo.online/tiktok-video.html
+
+انسخ رابط المقطع من تيك توك والصقه في «سيفو»، ثم اختر فيديو أو صوتًا.
+
+### خطوات التحميل
+1. ثبّت «سيفو»: نزّل ملف التطبيق من هذا الموقع وثبّته، وتجد الشرح في طريقة التثبيت.
+2. انسخ رابط المقطع: في تيك توك اضغط سهم المشاركة على المقطع، ثم «نسخ الرابط».
+3. الصقه في «سيفو»: اضغط زر اللصق بجانب خانة الرابط في الشاشة الرئيسية.
+4. اختر «فيديو» أو «صوت MP3»: ويبدأ التنزيل، ثم تجد الملف في مكتبتك.
+
+### هل يُحمَّل فيديو تيك توك بدون علامة مائية؟
+يأخذ «سيفو» النسخة الخالية من العلامة حين يوفّرها الموقع، ولا يمحو علامة من نسخة لا تأتي إلا بها.
+
+### هل أستطيع حفظ صوت المقطع فقط؟
+نعم، اختر «صوت MP3».
+
+### هل «سيفو» تابع لتيك توك؟
+لا، تطبيق مستقل. ولا تنشر مقاطع غيرك إلا بإذنهم.
+
