@@ -16,7 +16,6 @@ https://getsevo.online/en/
 - Formats: MP4 video, MP3 sound up to 320 kbps
 - Languages: Arabic and English
 - Account: Not needed
-- Licence: GPL-3.0, open source
 - Where to get it: This website, not Google Play
 - Official website: getsevo.online
 
@@ -100,7 +99,7 @@ Yes. What you have downloaded is on your phone and plays offline; downloading it
 Download the file from this site and open it, then allow your browser to install apps when the phone asks. If Play Protect warns you, tap “More details” and then “Install anyway”.
 
 ### Is Sevo safe?
-Its source code is published under GPL-3.0 for anyone to read, and the file is signed with the developer’s key, so your phone refuses an update signed by anyone else. It contains no trackers. Get it only from this website.
+Its source code is published for anyone to read, and the file is signed with the developer’s key, so your phone refuses an update signed by anyone else. It contains no trackers. Get it only from this website.
 
 ### Why is it not on Google Play?
 The store’s policies do not accept some of what a downloader of this kind does, so it is offered directly from this website.
@@ -248,7 +247,6 @@ https://getsevo.online/
 - الصيغ: فيديو MP4، وصوت MP3 حتى 320 كيلوبت
 - اللغات: العربية والإنجليزية
 - الحساب: غير مطلوب
-- الرخصة: GPL-3.0، مفتوح المصدر
 - التوزيع: من هذا الموقع مباشرة، وليس على جوجل بلاي
 - الموقع الرسمي: getsevo.online
 
@@ -332,7 +330,7 @@ https://getsevo.online/
 نزّل الملف من هذا الموقع وافتحه، ثم اسمح للمتصفح بتثبيت التطبيقات حين يطلب الهاتف ذلك. وإن ظهر تنبيه Play Protect فاضغط «المزيد من التفاصيل» ثم «التثبيت على أي حال».
 
 ### هل «سيفو» آمن؟
-شيفرته المصدرية منشورة برخصة GPL-3.0 ليفحصها من يشاء، وملفه موقّع بمفتاح المطوّر فلا يقبل الهاتف تحديثًا من غيره، ولا يضم أدوات تتبّع. نزّله من هذا الموقع وحده.
+شيفرته المصدرية منشورة ليفحصها من يشاء، وملفه موقّع بمفتاح المطوّر فلا يقبل الهاتف تحديثًا من غيره، ولا يضم أدوات تتبّع. نزّله من هذا الموقع وحده.
 
 ### لماذا ليس على متجر جوجل بلاي؟
 سياسات المتجر لا تقبل بعض ما يفعله تطبيق تنزيل من هذا النوع، لذلك يُوزَّع من هذا الموقع مباشرة.
