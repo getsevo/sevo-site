@@ -22,6 +22,8 @@
 - [Arabic home page](https://getsevo.online/): features, installation guide, privacy and common questions.
 - [English home page](https://getsevo.online/en/): the same in English.
 - [Download a video from a link](https://getsevo.online/en/download-video.html): steps and common questions.
+- [Download a Facebook video](https://getsevo.online/en/facebook-video.html): steps and common questions.
+- [Download a TikTok video](https://getsevo.online/en/tiktok-video.html): steps and common questions.
 - [Convert video to MP3](https://getsevo.online/en/video-to-mp3.html): from a link, or from a video already on the phone.
 - [Save WhatsApp statuses](https://getsevo.online/en/whatsapp-status.html): steps and common questions.
 - [User guide](https://getsevo.online/en/help.html): downloading, fixing a failed download or install, and how to reach us.
