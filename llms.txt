@@ -8,10 +8,10 @@
 - Website: https://getsevo.online/
 - Platform: Android 7.0 or later, 64-bit (arm64). Not available for iPhone.
 - Price: free. No account or subscription.
-- Current version: 5.2, released 2026-12-31
+- Current version: 5.3, released 2027-01-02
 - File: 57.1 MB APK
-- Download: https://github.com/getsevo/sevo-site/releases/download/v5.2/sevo-5.2-arm64.apk
-- Source code: https://getsevo.online/sevo-5.2-source.zip
+- Download: https://github.com/getsevo/sevo-site/releases/download/v5.3/sevo-5.3-arm64.apk
+- Source code: https://getsevo.online/sevo-5.3-source.zip
 - Distribution: this website only. Not on Google Play.
 - Formats: MP4 video; MP3 audio up to 320 kbps.
 - Does not break content protection (DRM). Users may only download what they have the right to.

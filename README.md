@@ -7,7 +7,7 @@
 **تطبيق أندرويد مجاني ينزّل الفيديو MP4 والصوت MP3 ويشغّلهما، بلا حساب ولا تتبّع.**<br>
 Free Android app that downloads MP4 video and MP3 audio and plays them. No account, no tracking.
 
-[![Download](https://img.shields.io/badge/%D8%AA%D9%86%D8%B2%D9%8A%D9%84_%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-APK-2F6BFF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/getsevo/sevo-site/releases/download/v5.2/sevo-5.2-arm64.apk)
+[![Download](https://img.shields.io/badge/%D8%AA%D9%86%D8%B2%D9%8A%D9%84_%D8%A7%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-APK-2F6BFF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/getsevo/sevo-site/releases/download/v5.3/sevo-5.3-arm64.apk)
 [![Website](https://img.shields.io/badge/getsevo.online-7C2AD9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://getsevo.online/)
 
 ![Downloads](https://img.shields.io/github/downloads/getsevo/sevo-site/total?label=downloads&color=2F6BFF)
@@ -73,7 +73,7 @@ Sevo saves MP4 video and MP3 audio from links to your Android phone and plays th
 
 **Install:** download the APK, open it, allow your browser to install apps, and if Play Protect warns you, tap “More details” then “Install anyway”. Full guide: [getsevo.online/en](https://getsevo.online/en/#install).
 
-**Version 5.2** ([57.1 MB](https://github.com/getsevo/sevo-site/releases/download/v5.2/sevo-5.2-arm64.apk)). Source code of this release: [sevo-5.2-source.zip](sevo-5.2-source.zip). Also: [user guide](https://getsevo.online/en/help.html), [privacy](https://getsevo.online/en/privacy.html), [terms](https://getsevo.online/en/terms.html).
+**Version 5.3** ([57.1 MB](https://github.com/getsevo/sevo-site/releases/download/v5.3/sevo-5.3-arm64.apk)). Source code of this release: [sevo-5.3-source.zip](sevo-5.3-source.zip). Also: [user guide](https://getsevo.online/en/help.html), [privacy](https://getsevo.online/en/privacy.html), [terms](https://getsevo.online/en/terms.html).
 
 **Follow:** [Telegram](https://t.me/getsevo) · [Facebook](https://www.facebook.com/getsevo.online) · [Instagram](https://www.instagram.com/getsevo.online/)
 

@@ -9,8 +9,8 @@ https://getsevo.online/en/
 - Type: Media downloader and player for Android
 - Downloads from: Facebook, TikTok, Instagram and other sites, and direct file links
 - Price: Free
-- Version: 5.2
-- Released: December 31, 2026
+- Version: 5.3
+- Released: January 2, 2027
 - File size: 57.1 MB
 - Requires: Android 7.0 or later, 64-bit processor
 - Formats: MP4 video, MP3 sound up to 320 kbps
@@ -240,8 +240,8 @@ https://getsevo.online/
 - النوع: تنزيل الوسائط وتشغيلها، لأندرويد
 - يحمّل من: فيسبوك وتيك توك وإنستغرام ومواقع أخرى، وروابط الملفات المباشرة
 - السعر: مجاني
-- الإصدار: 5.2
-- تاريخ الإصدار: 31 ديسمبر 2026
+- الإصدار: 5.3
+- تاريخ الإصدار: 2 يناير 2027
 - حجم الملف: 57.1 ميغابايت
 - يتطلب: أندرويد 7.0 أو أحدث، بمعالج 64 بت
 - الصيغ: فيديو MP4، وصوت MP3 حتى 320 كيلوبت
